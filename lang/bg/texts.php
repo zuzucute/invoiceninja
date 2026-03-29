@@ -5944,6 +5944,10 @@ $lang = array(
     'unapplied_payments' => 'Unapplied Payments',
     'debit' => 'Debit',
     'auto_convert_credit_help' => 'Automatically link or create a payment matching these rules.',
+    'mobile_payment' => 'Мобилно плащане',
+    'awaiting_payment' => 'Изчаква плащане',
+    'payment_confirmed' => 'Платена',
+    'payment_expired' => 'Плащането изтече. Моля, върнете се и опитайте отново.',
 );
 
 return $lang;
