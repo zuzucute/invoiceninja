@@ -261,9 +261,8 @@ class Gateway extends StaticModel
                 ]; //Blockonomics
             case 66:
                 return [
-                    GatewayType::CREDIT_CARD => ['refund' => true, 'token_billing' => true],
-                    GatewayType::BANK_TRANSFER => ['refund' => true, 'token_billing' => true],
-                ]; //LawPay
+                    GatewayType::CREDIT_CARD => ['refund' => true, 'token_billing' => true, 'webhooks' => ['all']],
+                ]; //Helcim
             default:
                 return [];
         }

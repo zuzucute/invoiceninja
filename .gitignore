@@ -40,12 +40,3 @@ _ide_helper.php
 /composer.phar
 .tx/
 .phpunit.cache
-CLAUDE.md
-boost.json
-AGENTS.md
-junie/
-.agents/
-.claude/
-.codex/
-.cursor/
-.mcp.json
