@@ -41,7 +41,7 @@
         "lodash": "^4.18.1",
         "resolve-url-loader": "^4.0.0",
         "sass": "^1.43.4",
-        "sass-loader": "^12.3.0",
+        "sass-loader": "^16.0.7",
         "signature_pad": "^5.0.2"
     },
     "type": "module"
